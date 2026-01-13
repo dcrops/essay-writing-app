@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+langchain-openai
+langchain-core
+langgraph
+tavily-python
+pydantic
